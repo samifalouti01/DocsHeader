@@ -1,0 +1,5 @@
+{
+  "name": "DocuHeader",
+  "description": "Batch process DOCX and XLS files by adding custom headers and converting them to PDF.",
+  "requestFramePermissions": []
+}
